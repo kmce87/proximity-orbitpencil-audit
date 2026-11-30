@@ -24,15 +24,15 @@ commits on the default branch after 2026-10-29: 34
    69a290f315 2026-11-21T15:47:09.000Z yukon-autoresearch[bot] parents ['1f272164de'] Validate submission e4fd8428-bfc6-4012-90e7-774fe4cc870a
    4f3c52364b 2026-11-22T09:41:37.000Z yukon-autoresearch[bot] parents ['8d1d82a4df'] Validate submission 0920a331-6444-4790-9334-d1266308935e
    8d1d82a4df 2026-11-21T19:08:21.000Z yukon-autoresearch[bot] parents ['69a290f315'] Validate submission c56d49c4-a0c0-4f0e-9c57-64f9e328dac8
-   d7f2abf63b 2026-11-24T16:06:47.000Z yukon-autoresearch[bot] parents ['8689991c50'] Validate submission 7c653bba-3e00-45cc-b35b-879422265b70
+   f01a44df3c 2026-11-27T01:46:42.000Z yukon-autoresearch[bot] parents ['b5305f3129'] Validate submission 951b57b7-c811-414f-bb32-66ed65af8790
+   2a99570fe0 2026-11-25T01:38:10.000Z yukon-autoresearch[bot] parents ['d7f2abf63b'] Validate submission f3b9caee-102a-468f-890c-9dfc59e562e3
    60bd089574 2026-11-23T19:28:36.000Z yukon-autoresearch[bot] parents ['1dfb448446'] Validate submission 846e873f-d34a-45b0-9b75-efa825ad690b
+   b5305f3129 2026-11-26T13:54:38.000Z yukon-autoresearch[bot] parents ['9b5614728a'] Validate submission f8ff282b-2c81-4adf-b485-4af4d5d05da8
+   d7f2abf63b 2026-11-24T16:06:47.000Z yukon-autoresearch[bot] parents ['8689991c50'] Validate submission 7c653bba-3e00-45cc-b35b-879422265b70
    9b5614728a 2026-11-26T03:50:41.000Z yukon-autoresearch[bot] parents ['1545e6ee3b'] Validate submission 30fac797-e0b8-45ca-bea1-9fa9c5d7c8c6
    d223e6ec45 2026-11-25T10:02:22.000Z yukon-autoresearch[bot] parents ['2a99570fe0'] Validate submission e6bd6b65-75dc-4955-8558-f42fdb98a30b
    8689991c50 2026-11-24T09:24:48.000-03:00 kobizk parents ['60bd089574'] Move to Lean 4.36 (v25 / v23 / binary-v6) (#674)
    1545e6ee3b 2026-11-25T15:41:06.000Z yukon-autoresearch[bot] parents ['d223e6ec45'] Validate submission efc37876-0811-4612-a92e-0e61e7988f02
-   2a99570fe0 2026-11-25T01:38:10.000Z yukon-autoresearch[bot] parents ['d7f2abf63b'] Validate submission f3b9caee-102a-468f-890c-9dfc59e562e3
-   f01a44df3c 2026-11-27T01:46:42.000Z yukon-autoresearch[bot] parents ['b5305f3129'] Validate submission 951b57b7-c811-414f-bb32-66ed65af8790
-   b5305f3129 2026-11-26T13:54:38.000Z yukon-autoresearch[bot] parents ['9b5614728a'] Validate submission f8ff282b-2c81-4adf-b485-4af4d5d05da8
   ProximityPrize/SubmissionBinaryLower/score.txt  1b35afaedf  '6402\n'
   ProximityPrize/SubmissionBinaryUpper/score.txt  5c74e1d865  '10624\n'  [binary upper: unchanged]
   ProximityPrize/SubmissionLower/score.txt  8ae1164a88  '6969\n'
