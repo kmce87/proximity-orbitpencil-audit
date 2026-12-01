@@ -20,6 +20,10 @@ Run 39 read the caught-up index (v4.36.0, ArkLib 151fd29, CompPoly cc71356; bina
 and marks the toolchain and pin lines against those values ([as in run 39] or [CHANGED since run 39]).
 A pin move does not change the exit code: it matters only for a new Lean candidate.
 
+Run 51: #706 (merged 2026-11-30 22:21:34 UTC, 78182686df) pinned both binary tracks to the verifier
+release binary-v7 (kernel checks on). Verifier pins are not in the code index (binary-v6, binary-v7,
+aws-64g: 0 hits), so they are read from PR titles and bodies (search/issues), not by this script.
+
 Usage: python3 recheck_official.py [--since 2026-10-29] [--prs-since 2026-11-12]
 Exit code 0 if SubmissionBinaryUpper is still 10624 / 917441, 1 if it changed, 2 on API errors,
 3 if either file is missing from the code index (moved, renamed or deleted: read the PRs).
