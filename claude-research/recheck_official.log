@@ -1,4 +1,4 @@
-commits on the default branch after 2026-10-29: 37
+commits on the default branch after 2026-10-29: 38
    65690b3bad 2026-11-15T15:04:52.000Z yukon-autoresearch[bot] parents ['e1dc051a11'] Validate submission aeff647b-c1cf-4989-a90a-a63204949fae
    fadb143d8c 2026-11-14T09:33:00.000Z yukon-autoresearch[bot] parents ['eb82d3bf04'] Validate submission 1f9eec96-6c07-460f-b50f-0959cf98989b
    e1dc051a11 2026-11-15T03:08:25.000Z yukon-autoresearch[bot] parents ['fadb143d8c'] Validate submission 210c0ed4-0736-4130-a33e-9ef3f4f7408e
@@ -33,10 +33,11 @@ commits on the default branch after 2026-10-29: 37
    d223e6ec45 2026-11-25T10:02:22.000Z yukon-autoresearch[bot] parents ['2a99570fe0'] Validate submission e6bd6b65-75dc-4955-8558-f42fdb98a30b
    8689991c50 2026-11-24T09:24:48.000-03:00 kobizk parents ['60bd089574'] Move to Lean 4.36 (v25 / v23 / binary-v6) (#674)
    1545e6ee3b 2026-11-25T15:41:06.000Z yukon-autoresearch[bot] parents ['d223e6ec45'] Validate submission efc37876-0811-4612-a92e-0e61e7988f02
+   4b4a59466e 2026-11-30T22:39:02.000Z yukon-autoresearch[bot] parents ['78182686df'] Validate submission 1546b49b-5877-4c54-abdb-574f87b62edb
    78182686df 2026-11-30T17:21:33.000-05:00 kobizk parents ['f01a44df3c', '54ebfd5949'] Merge pull request #706 from proximity-prize/pin-kernel-checks-v28
    54ebfd5949 2026-11-30T16:31:13.000-05:00 kobizk parents ['f17be6a039'] Keep reduction lower on v25 until v28 is timed under the limit
    f17be6a039 2026-11-30T12:15:04.000-05:00 kobizk parents ['f01a44df3c'] Pin all four tracks to the kernel-checks-on release (v28 / v24 / binary-v7)
-  ProximityPrize/SubmissionBinaryLower/score.txt  1b35afaedf  '6402\n'
+  ProximityPrize/SubmissionBinaryLower/score.txt  f88df7f1c3  '6407\n'
   ProximityPrize/SubmissionBinaryUpper/score.txt  5c74e1d865  '10624\n'  [binary upper: unchanged]
   ProximityPrize/SubmissionLower/score.txt  8ae1164a88  '6969\n'
   ProximityPrize/SubmissionUpper/score.txt  bc95c67e89  '11613\n'
@@ -45,8 +46,8 @@ commits on the default branch after 2026-10-29: 37
   toolchain lean-toolchain  00f848359b  'leanprover/lean4:v4.36.0\n'  [as in run 39]
   pin Arklib lake-manifest.json  65ed63a5ad  rev 151fd2944b7b7948d73e6d06cc738db5a5660aa0  [as in run 39]
   pin CompPoly lake-manifest.json  65ed63a5ad  rev cc71356a04fc45cb3efedadf09dd4fcf27f8fdc1  [as in run 39]
-PRs in total: 699
-PRs updated after 2026-11-24: 21
+PRs in total: 703
+PRs updated after 2026-11-24: 25
    #687 closed merged 2026-11-25T06:24:46Z 2026-11-25T06:24:47Z @steph4n-gh (claimed score: 69.62): Validate submission f3b9caee-102a-468f-890c-9dfc59e562e3
    #688 closed merged None 2026-11-25T06:25:08Z @patternrecognition9-del (claimed score: 69.62): Validate submission 4339767c-581c-4587-ba09-beddcfb
    #689 closed merged None 2026-11-25T08:44:06Z @BitWonka (claimed score: 69.63): Validate submission 703e25e9-bab7-4f9b-b2f4-db0d9427e96f
@@ -67,6 +68,10 @@ PRs updated after 2026-11-24: 21
    #704 closed merged None 2026-11-29T17:36:47Z @BitWonka (claimed score: 64.07): Validate submission 06ce94fa-d19c-4383-8051-74f7623474e1
    #705 closed merged None 2026-11-30T19:42:10Z @BitWonka (claimed score: 69.7): Validate submission ad80349b-fd66-4174-b424-2dcf763472be
    #706 closed merged 2026-11-30T22:21:34Z 2026-11-30T22:21:34Z Pin upper and binary tracks to the kernel-checks-on release
-   #707 open merged None 2026-11-30T22:39:32Z @BitWonka (claimed score: 64.07): Validate submission 1546b49b-5877-4c54-abdb-574f87b62edb
+   #707 closed merged 2026-12-01T03:30:25Z 2026-12-01T03:30:25Z @BitWonka (claimed score: 64.07): Validate submission 1546b49b-5877-4c54-abdb-574f87b62edb
+   #708 closed merged None 2026-12-01T10:00:46Z @BitWonka (claimed score: 69.7): Validate submission 3ec586bf-0064-4514-85f9-db8297050b1f
+   #709 closed merged None 2026-12-01T08:32:14Z @yukonautominer (claimed score: 69.7): Validate submission 3299cd26-d0c4-4948-bbfb-c4d9d3d82ed1
+   #710 open merged None 2026-12-01T08:34:19Z @yukonautominer (claimed score: 69.7): Validate submission 77cdf79f-b4a5-40cc-8448-2b37d20aaaee
+   #711 closed merged None 2026-12-01T10:57:01Z @fkiene (claimed score: 64.08): Validate submission 742b90ca-621a-4a81-bae5-2bbd8a5cf17f
 issues updated after 2026-10-29: 0
 binary upper record unchanged: 10624 / 917441
