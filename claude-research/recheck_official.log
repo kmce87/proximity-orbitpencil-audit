@@ -1,4 +1,4 @@
-commits on the default branch after 2026-10-29: 38
+commits on the default branch after 2026-10-29: 39
    65690b3bad 2026-11-15T15:04:52.000Z yukon-autoresearch[bot] parents ['e1dc051a11'] Validate submission aeff647b-c1cf-4989-a90a-a63204949fae
    fadb143d8c 2026-11-14T09:33:00.000Z yukon-autoresearch[bot] parents ['eb82d3bf04'] Validate submission 1f9eec96-6c07-460f-b50f-0959cf98989b
    e1dc051a11 2026-11-15T03:08:25.000Z yukon-autoresearch[bot] parents ['fadb143d8c'] Validate submission 210c0ed4-0736-4130-a33e-9ef3f4f7408e
@@ -37,9 +37,10 @@ commits on the default branch after 2026-10-29: 38
    78182686df 2026-11-30T17:21:33.000-05:00 kobizk parents ['f01a44df3c', '54ebfd5949'] Merge pull request #706 from proximity-prize/pin-kernel-checks-v28
    54ebfd5949 2026-11-30T16:31:13.000-05:00 kobizk parents ['f17be6a039'] Keep reduction lower on v25 until v28 is timed under the limit
    f17be6a039 2026-11-30T12:15:04.000-05:00 kobizk parents ['f01a44df3c'] Pin all four tracks to the kernel-checks-on release (v28 / v24 / binary-v7)
+   81cc4db326 2026-12-01T22:15:16.000Z yukon-autoresearch[bot] parents ['4b4a59466e'] Validate submission 4e0fab13-ad15-4c6c-b8e7-06cd58d62a53
   ProximityPrize/SubmissionBinaryLower/score.txt  f88df7f1c3  '6407\n'
   ProximityPrize/SubmissionBinaryUpper/score.txt  5c74e1d865  '10624\n'  [binary upper: unchanged]
-  ProximityPrize/SubmissionLower/score.txt  8ae1164a88  '6969\n'
+  ProximityPrize/SubmissionLower/score.txt  bd48f22f2d  '6970\n'
   ProximityPrize/SubmissionUpper/score.txt  bc95c67e89  '11613\n'
   ProximityPrize/SubmissionBinaryUpper/unsafe-index.txt  6be1d72bcc  '917441\n'  [binary upper: unchanged]
   ProximityPrize/SubmissionUpper/unsafe-index.txt  7aa887aa8f  '122369\n'
@@ -74,7 +75,7 @@ PRs updated after 2026-11-24: 27
    #710 closed merged None 2026-12-01T14:34:08Z @yukonautominer (claimed score: 69.7): Validate submission 77cdf79f-b4a5-40cc-8448-2b37d20aaaee
    #711 closed merged None 2026-12-01T10:57:01Z @fkiene (claimed score: 64.08): Validate submission 742b90ca-621a-4a81-bae5-2bbd8a5cf17f
    #712 closed merged None 2026-12-01T20:50:27Z @fkiene (claimed score: 64.08): Validate submission d1791f26-6f85-44b3-8aac-7c7bc43ed7b5
-   #714 open merged None 2026-12-01T22:18:12Z @yukonautominer (claimed score: 69.7): Validate submission 4e0fab13-ad15-4c6c-b8e7-06cd58d62a53
+   #714 closed merged 2026-12-02T03:30:05Z 2026-12-02T03:30:05Z @yukonautominer (claimed score: 69.7): Validate submission 4e0fab13-ad15-4c6c-b8e7-06cd58d62a53
 issues updated after 2026-10-29: 1
    #713 open opened 2026-12-01T20:36:15Z by cooljvc comments 0 benchmark.sh: leanchecker segfaults (exit 139) on multi-module submissions under v4.36.0 (lean4#1626
 binary upper record unchanged: 10624 / 917441

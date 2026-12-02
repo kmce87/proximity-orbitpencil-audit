@@ -20,7 +20,7 @@ Profile: K = BF64, challenge field Ext3 (|F| = 2^192), domain = first 2^21 polyn
 words (an F_2-subspace), k = 2^20, budget B* = 2^192 / 2^128 = **2^64** bad slopes (strict: 2^64 + 1 winners needed).
 Exact score of the record: 106.2397. A score of 106.23 needs agreement >= 1179774, i.e. 63 more positions.
 
-## FINAL (run 9, 2026-11-07; refreshed at the close, run 25, 2026-11-18; rechecked to run 53, 2026-12-02): nothing beats 106.24
+## FINAL (run 9, 2026-11-07; refreshed at the close, run 25, 2026-11-18; rechecked to run 54, 2026-12-02): nothing beats 106.24
 
 **Result.** The time box (2026-11-17) is over and the job is finished. No construction beats BitWonka's
 record on paper, so no Lean candidate and no research/ branch were made. Best result: the record itself
@@ -29,7 +29,7 @@ analysed; 106.23 needs agreement 1179774 with more than 2^64 winners. Closest mi
 avoiding the core label (agreement 1179775, which would score 106.2297) has 2^62.430 members, short of 2^64
 by a factor of 2.969; the shortened quadric family has 2^60.415, short by 12; the K-line route at 19/32
 would score 96.27, but its winners lie in BF64, at most 2^64. Headline numbers rechecked with exact integers
-(`final_check.py`, `final_check.log`; written in run 9, reproduced exactly in runs 24 to 53).
+(`final_check.py`, `final_check.log`; written in run 9, reproduced exactly in runs 24 to 54).
 
 **What was tried** (details in Results and Theory):
 * Higher density (H1-H3, N9, N10): every class of mass 5N/8 stays below 2^64 members above 9N/16 at
@@ -56,17 +56,17 @@ cofactors (run 6) or signed classes with phi <= 2 (run 8) has more than 2^64 mem
 4. the K-line route needs kappa_S to hit BF64 up to a few thousand values, and a proof of it; kappa is a
    sum of three reciprocals over 17-dim subspaces, and Weil-type bounds need dimension about 49.
 
-**Official record at the close (runs 25-53, 2026-11-18 to 12-02).** SubmissionBinaryUpper on
+**Official record at the close (runs 25-54, 2026-11-18 to 12-02).** SubmissionBinaryUpper on
 proximity-prize/proximity-prize main is unchanged since PR #592: score.txt 10624, unsafe-index.txt 917441
 (BitWonka; blob ids 5c74e1d865 and 6be1d72bcc, exactly `git hash-object` of "10624\n" and "917441\n"). Run 11 read
 all branch heads (9 of 584 submission branches touch that folder, the latest on 2026-10-23, also 10624). From run 12
 only the GitHub search API was used (add_repo was never offered, so the official repo was not cloned again);
-`recheck_official.py` does it (log `recheck_official.log`, run 53, `--prs-since 2026-11-24`; exit 1 means binary
+`recheck_official.py` does it (log `recheck_official.log`, run 54, `--prs-since 2026-11-24`; exit 1 means binary
 upper changed, 3 that one of its files left the index; toolchain and pin lines are marked against the run 39 values).
-After eb82d3b (2026-10-29) main has 31 lower-track bot validations (yukon-autoresearch, #615 to #698, 68.16 to 69.69;
-the latest, #698 by @BitWonka, merged 2026-11-27 as f01a44df3c, SubmissionLower 6966 -> 6969), three binary lower
-validations (not this track: **#694**, @steph4n-gh, 64.00 -> 64.01, and **#695**, @BitWonka, 64.01 -> 64.02, both
-merged 2026-11-26; **#707**, @BitWonka, 64.02 -> 64.07, merged 2026-12-01 03:30 UTC as 4b4a59466e, blob f88df7f1c3 =
+After eb82d3b (2026-10-29) main has 39 commits: 32 lower-track bot validations (yukon-autoresearch, #615 to #714, 68.16
+to 69.70; the latest, #714 by @yukonautominer, merged 2026-12-02 03:30 UTC as 81cc4db326, SubmissionLower 6969 -> 6970,
+seen in run 54), three binary lower validations (not this track: **#694**, @steph4n-gh, 64.00 -> 64.01, and **#695**,
+@BitWonka, 64.01 -> 64.02, both merged 2026-11-26; **#707**, @BitWonka, 64.02 -> 64.07, merged 2026-12-01 03:30 UTC as 4b4a59466e, blob f88df7f1c3 =
 "6407\n", seen in run 52; lane B's prize-binary-6401-* branches of 2026-11-03 to 09, read by commit subject only,
 report blockers for 64.01) and two infrastructure merges by kobizk. **#674** ("Move to Lean 4.36 (v25 / v23 /
 binary-v6)", merged 2026-11-24 12:24:49 UTC as 8689991c50) put prod on Lean 4.36 and upstream ArkLib with the four
@@ -78,13 +78,13 @@ KoalaBear upper on v24 and both binary tracks on binary-v7, "the kernel-checks-o
 pool"; reduction lower stays on v25 (#691 and #693, plain lower pins v26 and v27, were closed unmerged the minute #706
 was opened). The verifier pins are not in the code index (binary-v6, binary-v7, aws-64g: 0 hits), but #707's commit is
 a child of the #706 merge and its 6407 is indexed, so the index is past #706 and binary upper still reads 10624 /
-917441 (run 53; main unchanged since run 52). 705 PRs (highest #714); open: only #714 (@yukonautominer, 69.7, lower
-track). Every PR after #611 except #674, #691, #693 and #706 is a lower-track claim (#694, #695, #704, #707, #711 and
-#712 binary lower ones), merged as above or closed unmerged (#682, #684 to #686, #688, #689, #696, #697, #699 to #705
+917441 (run 54; main 81cc4db326, whose SubmissionLower 6970 is indexed). 705 PRs (highest #714), none open. Every
+PR after #611 except #674, #691, #693 and #706 is a lower-track claim (#694, #695, #704, #707, #711 and #712 binary
+lower ones), merged as above or closed unmerged (#682, #684 to #686, #688, #689, #696, #697, #699 to #705
 and #708 to #712; among them #704, @BitWonka, binary lower 64.07, and #711 and #712, @fkiene, binary lower 64.08,
 closed 2026-12-01); #569 (an old Lean 4.34 upgrade) was closed unmerged on 2026-11-23. One issue updated after
-2026-10-29: **#713** (@cooljvc, opened 2026-12-01 20:36 UTC, open, no comments; seen in run 53): on 4b4a59466e,
-`./benchmark.sh upper` and `./benchmark.sh binary-upper` crash while kernel-checking the submission modules
+2026-10-29: **#713** (@cooljvc, opened 2026-12-01 20:36 UTC, seen in run 53; still open without comments in run
+54): on 4b4a59466e, `./benchmark.sh upper` and `./benchmark.sh binary-upper` crash while kernel-checking the submission modules
 (leanchecker segfault, exit 139, lean4#16267; the report says lean4#16320 fixes it in v4.37.0-rc1, not in v4.36.0).
 It concerns the verifier, not the record files; whether the official runs are affected is not known here. The other
 open issue, #583, dates from 2026-10-11. The pins in the task's Lean step (4.34.0, 34a834c, 411708c) are stale.
@@ -92,7 +92,7 @@ open issue, #583, dates from 2026-10-11. The pins in the task's Lean step (4.34.
 shows no standings and names better.codes, which the fetch tool blocks (not retried). The user checks better.codes
 before quoting 106.24.
 
-**Literature (web search, runs 10-53).** Nothing on binary upper newer than PR #592 (titled "claimed score:
+**Literature (web search, runs 10-54).** Nothing on binary upper newer than PR #592 (titled "claimed score:
 106.25", validated 10624). Two binary constructions, neither for this profile (both read only through the fetch
 tool's summary of the PDF; Recommendation (d)): arXiv 2610.15815 (run 28; M. Zhu, October 2026, the PDF credits an
 AI system with the proofs): full-field RS over F_(2^h), n = 2^h (or a dense puncturing), has 2^(h^2/8 - O(h))
@@ -114,7 +114,7 @@ characteristic-2 lower bound is for scalar combiners at rate 1/4), 2026/1893, 20
 2610.08610 (exposition, large characteristic, names the prize), 2610.31922 (an upper bound), 2610.38862 (run 34,
 title only: LCL equivalences and curve decoding), 2610.39256 (run 36, title only: one-point AG codes), 2607.10572
 (MCA lane), 2607.08516, 2604.09724 (prime fields), 2601.22482; ECCC TR26-169; HackMD notes (a survey, a Binius
-study guide; run 45: @zkpunk's "Reed-Solomon Proximity Gaps", on six November 2025 papers, no binary upper numbers), an OpenAI "Ten Advances" note, an ethresear.ch post by asanso (brute-force RS lists over F_13; probably the "When Lists Go Super Saiyan" post, title only, run 50); run 51: arXiv 2109.03179 (2021, contest design, unrelated) and an untitled EPFL Infoscience conference entry;
+study guide; run 45: @zkpunk's "Reed-Solomon Proximity Gaps", on six November 2025 papers, no binary upper numbers), an OpenAI "Ten Advances" note, an ethresear.ch post by asanso (brute-force RS lists over F_13; probably the "When Lists Go Super Saiyan" post, title only, run 50); run 51: arXiv 2109.03179 (2021, contest design, unrelated) and an untitled EPFL Infoscience conference entry; run 54: an untitled MIT DSpace entry (handle 1721.1/38667);
 news: koalaIRS12 of 2026-08-20/22 and its copies (KuCoin read in run 27: 63.99 / 116.13 only, no binary track; the
 "52.14-bit gap" headlines are the same figures; CryptoSlate not readable, run 33; edgeX and edgen.tech copies,
 titles only, run 36) and an Ethereum Foundation post "better codes challenge" (2026-08-20, title only). Not read
@@ -124,7 +124,7 @@ titles only, run 36) and an Ethereum Foundation post "better codes challenge" (2
 and 1501.04272, from run 43 2603.15617 and 2212.11262, from run 45 1311.7084, from run 47 2601.10047, from run 48
 2510.13775 and an NSF PAR copy (purl 10397173, untitled in the results), from run 49 another (purl 10467091,
 untitled) and Gal Arnon's thesis PDF (undated in the results), from run 50 2312.17097, from run 53 2602.07292 and a
-third NSF PAR copy (purl 10462228, untitled); ECCC TR26-164, TR26-074, TR26-057, TR25-166,
+third NSF PAR copy (purl 10462228, untitled), from run 54 2410.09031 (folded RS list size); ECCC TR26-164, TR26-074, TR26-057, TR25-166,
 TR25-169, TR25-146 (run 42), TR25-212 (run 43), TR20-169, TR12-146;
 ePrint 2026/782, 2026/891,
 2026/1894, 2026/2147, 2025/1712, 2025/2046, 2025/2054, 2025/2055, 2024/1609, 2024/1351, and 2026/2175 and 2026/2032
@@ -137,7 +137,7 @@ github.com/lalalune/ArkLib/pull/503 (rate limited, run 25).
 
 **ChatGPT lane B (read only).** All its binary upper branches (2026-11-03 to 2026-11-10 19:02 UTC) are
 negative or neutral gates consistent with this ledger, and no branch of any kind was pushed after two Koala
-scripts on 2026-11-11 (05:06 and 06:06 UTC), up to run 53 (215 branch heads). Branches of 2026-11-03..07
+scripts on 2026-11-11 (05:06 and 06:06 UTC), up to run 54 (215 branch heads). Branches of 2026-11-03..07
 (runs 9-11): coefficient injection, fixed Q, 420-row XOR, core extension, leading coefficient, affine offsets,
 a 2^15-class coefficient pigeonhole (too weak), 106.23 degree necessity, fibre trade (1179710, 64 short), fixed
 H-triple capacity (105 triples x 4 rows), score boundary, 64-point core (one degree over the code) and five
@@ -183,13 +183,13 @@ repo's research/ gate (`lean-434-candidates.yml`, lean-toolchain v4.34.0 on main
 submissions under v4.36.0 (binary upper included; fixed upstream in v4.37.0-rc1), so check its status first.
 
 **Scheduler.** Run 9 sent the finishing notification and run 25 the closing one (the first run after the time
-box); neither is to be repeated. Disabling the task from inside a run was refused every time (runs 9-53: either
+box); neither is to be repeated. Disabling the task from inside a run was refused every time (runs 9-54: either
 update_trigger said that changing a scheduled task during a scheduled run needs the user's approval in a turn that
 answers their own message, as in runs 41, 42 and 48, or the auto mode classifier denied update_trigger (enabled=false),
 mostly as a scheduled task delete (runs 40, 46, 47, 49, 50, 52 and 53 included), in runs 43 and 45 as "Unsanctioned
-Communication" and in runs 44 and 51 as "Destructive or Unwanted Actions"; no workaround was tried), so the user has to
+Communication" and in runs 44, 51 and 54 as "Destructive or Unwanted Actions"; no workaround was tried), so the user has to
 switch off "Binary-upper benchmark research" (trig_01JA8ECs6Hg1pJfYLhYBdfr5, cron 34 */12 UTC, still enabled at run
-53, next 2026-12-02 12:34 UTC; it does not stop by itself) where they manage scheduled tasks. Until then each run only
+54, next 2026-12-03 00:34 UTC; it does not stop by itself) where they manage scheduled tasks. Until then each run only
 rechecks the official record (`recheck_official.py`; exit 1 or 3 means read the merged PRs) and new lane B binary
 branches, updates the last run-log line in place, and notifies only if the binary upper record changes (other tracks,
 such as the lower-track merges #615-#698 and the binary lower moves #694, #695 and #707, do not count, nor does a
@@ -344,21 +344,21 @@ above 2^-30).
   read only for DKTZ notes (height 4 only, 116.81, worse). Run 21: PRs #612, #613 (lower track, closed). Run
   24 (2026-11-15 00:36 UTC): `recheck_official.py` added; main moved to fadb143 (#615, lower track). Binary
   upper 10624 / 917441 throughout; disabling the task refused in every run; no notifications.
-* 2026-11-18 to 12-02 (scheduled, runs 25-53; run 25 is the closing run; the slots from 2026-11-15 12:34 to
+* 2026-11-18 to 12-02 (scheduled, runs 25-54; run 25 is the closing run; the slots from 2026-11-15 12:34 to
   2026-11-17 12:34 UTC left no commit). Run 25 (2026-11-18 00:34 UTC): time box over, so step 2: FINAL refreshed
-  and condensed, closing notification sent. Runs 26-53 (to 2026-12-02 00:34 UTC), recheck only: main moved through
+  and condensed, closing notification sent. Runs 26-54 (to 2026-12-02 12:34 UTC), recheck only: main moved through
   the merges listed in FINAL: #674 (Lean 4.36, seen in run 38; the index caught up by run 39), #694 and #695 (binary
   lower 64.00 -> 64.02, runs 42 and 43), #698 (lower track, main f01a44df3c, run 44), #706 (both binary tracks pinned
-  to the verifier release binary-v7, kernel checks on; main 78182686df, run 51; a pin move) and #707 (binary lower
-  64.02 -> 64.07, main 4b4a59466e, run 52; its indexed score shows the index is past #706); none is binary upper, so
-  no notification. Run 53: main unchanged; #710 and #712 closed unmerged, #714 open (lower track); issue #713 opened
-  (leanchecker segfault under v4.36.0, verifier only, no notification); `recheck_official.py` now lists updated
-  issues. `recheck_official.py` gained the toolchain line and exit code 3 (run 36) and the pin lines (runs 38, 39);
-  toolchain and pins as in run 39 since. In each of runs 25-53: binary upper unchanged at 10624 / 917441
-  (`recheck_official.py`, log replaced), no new lane B branch (215 heads), `final_check.py` reproduced exactly, new web
-  hits set aside (listed in FINAL; run 28 found arXiv 2610.15815 and run 32 arXiv 2611.07607, both full-field
-  constructions, see Recommendation (d); run 31 ePrint 2026/2048, an upper bound; run 33 ePrint 2026/2245,
-  multiplicative subgroups, at most 2^31.98 at this agreement; runs 34 to 53 only titles, repeats, unrelated items or
+  to the verifier release binary-v7, kernel checks on; main 78182686df, run 51; a pin move), #707 (binary lower
+  64.02 -> 64.07, main 4b4a59466e, run 52; its indexed score shows the index is past #706) and #714 (lower track
+  69.69 -> 69.70, main 81cc4db326, run 54); none is binary upper, so no notification. Run 53: issue #713 opened
+  (leanchecker segfault under v4.36.0, verifier only, no notification; still open without comments in run 54), and
+  `recheck_official.py` now lists updated issues; it gained the toolchain line and exit code 3 in run 36 and the pin
+  lines in runs 38 and 39 (toolchain and pins as in run 39 since). In each of runs 25-54: binary upper unchanged at
+  10624 / 917441 (`recheck_official.py`, log replaced), no new lane B branch (215 heads), `final_check.py` reproduced
+  exactly, new web hits set aside (listed in FINAL; run 28 found arXiv 2610.15815 and run 32 arXiv 2611.07607, both
+  full-field constructions, see Recommendation (d); run 31 ePrint 2026/2048, an upper bound; run 33 ePrint 2026/2245,
+  multiplicative subgroups, at most 2^31.98 at this agreement; runs 34 to 54 only titles, repeats, unrelated items or
   items dated before the record), disabling the task refused, and no notification after run 25. Runs 34 and 39 also
-  condensed FINAL (IDs kept); runs 46, 51 to 53 condensed its official-record paragraph and this line. Later runs,
+  condensed FINAL (IDs kept); runs 46, 51 to 54 condensed its official-record paragraph and this line. Later runs,
   while the task stays enabled: recheck only, update this line in place, notify only on a binary upper change.
