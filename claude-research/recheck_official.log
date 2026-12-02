@@ -46,8 +46,8 @@ commits on the default branch after 2026-10-29: 38
   toolchain lean-toolchain  00f848359b  'leanprover/lean4:v4.36.0\n'  [as in run 39]
   pin Arklib lake-manifest.json  65ed63a5ad  rev 151fd2944b7b7948d73e6d06cc738db5a5660aa0  [as in run 39]
   pin CompPoly lake-manifest.json  65ed63a5ad  rev cc71356a04fc45cb3efedadf09dd4fcf27f8fdc1  [as in run 39]
-PRs in total: 703
-PRs updated after 2026-11-24: 25
+PRs in total: 705
+PRs updated after 2026-11-24: 27
    #687 closed merged 2026-11-25T06:24:46Z 2026-11-25T06:24:47Z @steph4n-gh (claimed score: 69.62): Validate submission f3b9caee-102a-468f-890c-9dfc59e562e3
    #688 closed merged None 2026-11-25T06:25:08Z @patternrecognition9-del (claimed score: 69.62): Validate submission 4339767c-581c-4587-ba09-beddcfb
    #689 closed merged None 2026-11-25T08:44:06Z @BitWonka (claimed score: 69.63): Validate submission 703e25e9-bab7-4f9b-b2f4-db0d9427e96f
@@ -71,7 +71,10 @@ PRs updated after 2026-11-24: 25
    #707 closed merged 2026-12-01T03:30:25Z 2026-12-01T03:30:25Z @BitWonka (claimed score: 64.07): Validate submission 1546b49b-5877-4c54-abdb-574f87b62edb
    #708 closed merged None 2026-12-01T10:00:46Z @BitWonka (claimed score: 69.7): Validate submission 3ec586bf-0064-4514-85f9-db8297050b1f
    #709 closed merged None 2026-12-01T08:32:14Z @yukonautominer (claimed score: 69.7): Validate submission 3299cd26-d0c4-4948-bbfb-c4d9d3d82ed1
-   #710 open merged None 2026-12-01T08:34:19Z @yukonautominer (claimed score: 69.7): Validate submission 77cdf79f-b4a5-40cc-8448-2b37d20aaaee
+   #710 closed merged None 2026-12-01T14:34:08Z @yukonautominer (claimed score: 69.7): Validate submission 77cdf79f-b4a5-40cc-8448-2b37d20aaaee
    #711 closed merged None 2026-12-01T10:57:01Z @fkiene (claimed score: 64.08): Validate submission 742b90ca-621a-4a81-bae5-2bbd8a5cf17f
-issues updated after 2026-10-29: 0
+   #712 closed merged None 2026-12-01T20:50:27Z @fkiene (claimed score: 64.08): Validate submission d1791f26-6f85-44b3-8aac-7c7bc43ed7b5
+   #714 open merged None 2026-12-01T22:18:12Z @yukonautominer (claimed score: 69.7): Validate submission 4e0fab13-ad15-4c6c-b8e7-06cd58d62a53
+issues updated after 2026-10-29: 1
+   #713 open opened 2026-12-01T20:36:15Z by cooljvc comments 0 benchmark.sh: leanchecker segfaults (exit 139) on multi-module submissions under v4.36.0 (lean4#1626
 binary upper record unchanged: 10624 / 917441

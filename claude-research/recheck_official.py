@@ -24,6 +24,9 @@ Run 51: #706 (merged 2026-11-30 22:21:34 UTC, 78182686df) pinned both binary tra
 release binary-v7 (kernel checks on). Verifier pins are not in the code index (binary-v6, binary-v7,
 aws-64g: 0 hits), so they are read from PR titles and bodies (search/issues), not by this script.
 
+Run 53: issues updated after --since are listed, not only counted (issue #713, 2026-12-01: the
+benchmark's leanchecker segfaults on multi-module submissions under v4.36.0; verifier only).
+
 Usage: python3 recheck_official.py [--since 2026-10-29] [--prs-since 2026-11-12]
 Exit code 0 if SubmissionBinaryUpper is still 10624 / 917441, 1 if it changed, 2 on API errors,
 3 if either file is missing from the code index (moved, renamed or deleted: read the PRs).
@@ -142,6 +145,9 @@ def main():
               it["updated_at"], it["title"][:100])
     i = gh_search("issues", f"repo:{REPO} is:issue updated:>{a.since}")
     print(f"issues updated after {a.since}: {i['total_count']}")
+    for it in sorted(i["items"], key=lambda x: x["number"]):  # run 53: list them (#713 was the first)
+        print("  ", f"#{it['number']}", it["state"], "opened", it["created_at"], "by",
+              (it.get("user") or {}).get("login"), "comments", it.get("comments"), it["title"][:100])
 
     if changed:
         print("BINARY UPPER CHANGED")
